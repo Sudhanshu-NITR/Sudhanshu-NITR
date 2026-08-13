@@ -40,9 +40,17 @@
 ### 📊 GitHub Stats
 
 <div align="center" style="display: flex; justify-content: center; align-items: center; gap: 20px; flex-wrap: wrap;">
-  <!-- <img src="https://github-readme-stats.vercel.app/api?username=Sudhanshu-NITR&show_icons=true&theme=tokyonight" alt="Sudhanshu's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sudhanshu-NITR&layout=compact&theme=tokyonight" alt="Top Languages" /> -->
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=Sudhanshu-NITR&theme=tokyonight" alt="GitHub Streak" /></a>
+
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=Sudhanshu-NITR&hide_title=true&show_icons=true&include_all_commits=true&theme=tokyonight"
+    alt="Sudhanshu's GitHub Stats"
+  />
+
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs?username=Sudhanshu-NITR&layout=compact&hide_title=true&langs_count=6&theme=tokyonight"
+    alt="Sudhanshu's Top Languages"
+  />
+
 </div>
 
 ---
