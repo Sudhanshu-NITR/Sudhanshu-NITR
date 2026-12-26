@@ -1,86 +1,73 @@
-<h1 align="center">Hey there 👋, I'm Sudhanshu Kadam</h1>
-<h3 align="center">💻 Software Developer | ☁️ DevOps Enthusiast | 🧠 GenAI Enthusiast <br />⚔️ Competitive Programmer | 🎓 NIT Rourkela</h3>
+<div align="center">
 
-<p align="center">
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
+# Hi, I'm Sudhanshu Kadam 👋
 
-  <!-- Frontend -->
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
+**Software Developer · DevOps · Generative AI · Competitive Programmer**
 
-  <!-- Backend -->
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://sudhanshuk.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sudhanshu-kadam-41a2712ba)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sudhanshu.kadam.99@gmail.com)
 
-  <!-- Databases -->
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white"/>
-
-  <!-- AI / CV -->
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-
-  <!-- DevOps -->
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<div align="center" style="display: flex; justify-content: center; align-items: center; gap: 20px; flex-wrap: wrap;">
-
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=Sudhanshu-NITR&hide_title=true&show_icons=true&include_all_commits=true&theme=tokyonight"
-    alt="Sudhanshu's GitHub Stats"
-  />
-
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs?username=Sudhanshu-NITR&layout=compact&hide_title=true&langs_count=6&theme=tokyonight"
-    alt="Sudhanshu's Top Languages"
-  />
+I build practical, full-stack systems and deploy them with modern infrastructure. My work spans AI-powered applications, cloud-native services, developer tooling, and real-time platforms.
 
 </div>
 
----
+## 🚀 Featured Projects
 
-### 🌐 My Profiles
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [**CityLive**](https://github.com/Sudhanshu-NITR/CityLive) | Real-time urban hazard intelligence with AI-assisted incident clustering and live map updates. | Next.js, Go, Python, FastAPI, Neo4j, Kubernetes, GitHub Actions |
+| [**Eco-Farm Assist**](https://github.com/Sudhanshu-NITR/EcoFarm-Assist) | AI-powered agricultural advisory for crop, fertilizer, and disease guidance. | Next.js, TypeScript, MongoDB, Gemini, Vertex AI, Google Earth Engine |
+| [**OrganLink**](https://github.com/Sudhanshu-NITR/OrganLink) | Connects hospitals, donors, and recipients to reduce delays in organ transplant coordination. | React, Node.js, Express, MongoDB, JWT |
+| [**SmartStockX**](https://github.com/Sudhanshu-NITR/SmartStockX) | Intelligent inventory revival engine for identifying inefficient stock. | JavaScript, MERN |
 
-<p align="center" >
-  <a href="https://github.com/Sudhanshu-NITR">
-    <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://leetcode.com/Sudhanshu_Kadam/">
-    <img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" />
-  </a>
-  <a href="https://codeforces.com/profile/Sudhanshu_Kadam">
-    <img src="https://img.shields.io/badge/-Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
-  </a>
-  <a href="https://www.codechef.com/users/sudhanshu_1804">
-    <img src="https://img.shields.io/badge/-CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
-  </a>
-</p>
+## 🧰 Tech Stack
 
----
+### Languages & Frameworks
 
-### 🌐 Connect With Me
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sudhanshu-kadam-41a2712ba"><img src="https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin" /></a>
-  <a href="mailto:sudhanshu.kadam.99@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+### AI, Data & Infrastructure
 
----
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-<p align="center">⚡ Dream it. Code it. Deploy it. ⚡</p>
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sudhanshu-NITR&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" alt="Sudhanshu's GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sudhanshu-NITR&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top languages" />
+
+</div>
+
+## 🎯 Competitive Programming
+
+I enjoy algorithms, data structures, and problem solving. Find me on:
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Sudhanshu_Kadam/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Sudhanshu_Kadam)
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/sudhanshu_1804)
+
+## 🎓 About
+
+- Student at **NIT Rourkela**
+- Interested in **full-stack engineering, platform engineering, DevOps, and applied AI**
+- Always open to collaborating on meaningful software products
+
+<div align="center">
+
+**Building things that solve real problems.**
+
+</div>
