@@ -16,10 +16,11 @@ I build practical, full-stack systems and deploy them with modern infrastructure
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [**CityLive**](https://github.com/Sudhanshu-NITR/CityLive) | Real-time urban hazard intelligence with AI-assisted incident clustering and live map updates. | Next.js, Go, Python, FastAPI, Neo4j, Kubernetes, GitHub Actions |
-| [**Eco-Farm Assist**](https://github.com/Sudhanshu-NITR/EcoFarm-Assist) | AI-powered agricultural advisory for crop, fertilizer, and disease guidance. | Next.js, TypeScript, MongoDB, Gemini, Vertex AI, Google Earth Engine |
-| [**OrganLink**](https://github.com/Sudhanshu-NITR/OrganLink) | Connects hospitals, donors, and recipients to reduce delays in organ transplant coordination. | React, Node.js, Express, MongoDB, JWT |
-| [**SmartStockX**](https://github.com/Sudhanshu-NITR/SmartStockX) | Intelligent inventory revival engine for identifying inefficient stock. | JavaScript, MERN |
+| [**CityLive**](https://github.com/Sudhanshu-NITR/CityLive) | Real-time urban hazard intelligence with AI-assisted incident clustering and live map updates. | Next.js, Go, Python, FastAPI, Neo4j, Kubernetes |
+| [**Twiggy Genie**](https://github.com/Sudhanshu-NITR/twiggy-genie) · [Live demo](https://twiggy-genie-jn1g.onrender.com) | Food-ordering platform for AI assistants, with a remote MCP server and its own web agent. | TypeScript, Node.js, MCP, SQLite |
+| [**Krasis**](https://github.com/Sudhanshu-NITR/Krasis) · [Live demo](https://krasis-mu.vercel.app) | AI-powered hybrid search engine for documentation. | Next.js, React, Python, hybrid search |
+| [**Eco-Farm Assist**](https://github.com/Sudhanshu-NITR/EcoFarm-Assist) | AI-driven agricultural guidance for crop planning, fertilizer use, and disease detection. | Next.js, TypeScript, MongoDB, Gemini, Vertex AI, Google Earth Engine |
+| [**BillBot AI**](https://github.com/Sudhanshu-NITR/BillBot_AI) | Uses AI agents to extract invoice data from PDFs and images and produce structured Excel reports. | React, Flask, Python, LangChain, Gemini |
 
 ## 🧰 Tech Stack
 
