@@ -45,12 +45,7 @@ I build practical, full-stack systems and deploy them with modern infrastructure
 
 ## 📊 GitHub Activity
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sudhanshu-NITR&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" alt="Sudhanshu's GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sudhanshu-NITR&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top languages" />
-
-</div>
+[View my contribution graph](https://github.com/Sudhanshu-NITR#contributions-calendar) · [Browse my recent activity](https://github.com/Sudhanshu-NITR?tab=activity) · [Explore my repositories](https://github.com/Sudhanshu-NITR?tab=repositories)
 
 ## 🎯 Competitive Programming
 
