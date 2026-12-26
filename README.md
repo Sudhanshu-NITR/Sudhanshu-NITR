@@ -45,7 +45,8 @@ I build practical, full-stack systems and deploy them with modern infrastructure
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ## 📊 GitHub Activity
-
+<div align="center">
+  
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sudhanshu-NITR&theme=tokyonight&hide_border=true&background=0D1117&ring=6e40c9&fire=00D9FF&currStreakLabel=00D9FF" alt="GitHub Streak" width="70%"/>
 
 </div>
